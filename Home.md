@@ -3,7 +3,20 @@ Until Bolt is developed enough to write a cohesive wiki, this will serve as gene
 
 ## Why Bolt?
 
-TODO
+LWC has been the go-to plugin for a long time. It's a great plugin. Unfortunately though, due to its age and the complexity of the code, as well as some of the design decisions made early on in its development, it's difficult to update and support new modern features.
+
+Because of this, I decided to start working on Bolt, which is intended to be a complete replacement for LWC.
+
+Bolt currently has these advantages (and more) over LWC:
+- Completely rewritten database handling: No blocking reads on the server thread. Faster and hopefully safer too.
+- Improved protection matchers: Every block can be protected, not only containers. Scaffolds, nether portals, vines, you name it.
+- A permission system that is much more flexible: Default protection types and permissions as well as access types and permissions can be fully customized.
+- First class entity locking support: Finally you can protect item frames, armor stands, and more. Entities can even be matched with blocks (for example, a locked lead attached to a fence will also cause the fence to be protected to prevent breaking the lead).
+- Improved handling of many game features: For example, use a redstone protection type wherever you need to protect redstone components. Also, hoppers automatically resolve their permission to take/put items from containers (so if you have a chain of protected hoppers, since you own them all items will transfer through seamlessly - no unnecessary hopper flag).
+- Custom translations with MiniMessage formatting are supported: Yes, finally easy-to-read color codes and named placeholders.
+- And much more: TBH the stuff above is just what I can come up with off the top of my head. Read on to see more in-depth explanations of Bolt's features.
+
+If that hasn't convinced you, don't worry. LWC will still be updated, however most new and interesting development will be focused on Bolt.
 
 ## Migration for LWC users
 
