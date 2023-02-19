@@ -59,6 +59,10 @@ TODO
 
 TODO
 
+## Custom Translations
+
+TODO
+
 ## FAQ
 
 This section will be updated with questions that people have about LWC and Bolt.
