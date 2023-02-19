@@ -199,7 +199,11 @@ entities:
 
 ## Custom Translations
 
-TODO
+Making your own is super simple in Bolt. Simply drop a `<lang>.properties` file into the Bolt plugin folder. Replace `<lang>` with the name of the language that you want, and make sure that in the configuration you set this to the same value.
+
+Copy the contents of [`en.properties`](https://github.com/pop4959/Bolt/blob/master/common/src/main/resources/lang/en.properties) and customize to your liking!
+
+Messages use [MiniMessage formatting](https://docs.adventure.kyori.net/minimessage/format.html). You can test [here](https://webui.adventure.kyori.net/) first to make sure it works (although it won't resolve custom placeholder tags which are added by Bolt).
 
 ## FAQ
 
