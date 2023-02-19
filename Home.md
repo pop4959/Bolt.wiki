@@ -135,7 +135,34 @@ Description: Displays technical information regarding protection event triggers 
 
 ## Configuration
 
-TODO
+Default translation language.
+
+Built-in support currently only for English, however you can create your own custom translation and use that value here.
+```
+language: en
+```
+
+Protection types. You can define your own here or change the permissions that they come with.
+
+There are a few built-in permissions currently:
+- `interact` allows interaction with a protection
+- `open` allows opening a container or menu
+- `deposit` allows putting items into containers
+- `withdraw` allows taking items from containers
+- `mount` allows mounting protected entities
+- `redstone` allows using redstone on a protection
+- `edit` allows editing a protection's ACL
+- `destroy` allows destroying (literally, by destroying / killing, or via unlocking) the protection
+
+```
+protections:
+  private: [ ]
+  redstone: [ "redstone" ]
+  display: [ "interact", "open" ]
+  deposit: [ "interact", "open", "deposit" ]
+  withdrawal: [ "interact", "open", "withdraw" ]
+  public: [ "interact", "open", "deposit", "withdraw", "mount" ]
+```
 
 ## Custom Translations
 
