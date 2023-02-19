@@ -3,7 +3,7 @@ Until Bolt is developed enough to write a cohesive wiki, this will serve as gene
 
 ## Why Bolt?
 
-LWC has been the go-to plugin for a long time. It's a great plugin. Unfortunately though, due to its age and the complexity of the code, as well as some of the design decisions made early on in its development, it's difficult to update and support new modern features.
+LWC has been the go-to protection plugin for a long time. It's a classic. Unfortunately though, due to its age and the complexity of the code, as well as some of the design decisions made early on in its development, it's difficult to update and support new modern features.
 
 Because of this, I decided to start working on Bolt, which is intended to be a complete replacement for LWC.
 
