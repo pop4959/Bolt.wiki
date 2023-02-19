@@ -43,7 +43,89 @@ The conversion should be safe, but be responsible and make a backup of your data
 
 ## Commands
 
-TODO
+### Player
+
+#### Lock
+
+Usage: `/bolt lock [type]` (alias: `/lock [type]`)
+
+Permission: `bolt.command.lock`
+
+Description: Lock a chest. Optionally provide a protection type to lock with (defaults to private).
+
+#### Unlock
+
+Usage: `/bolt unlock` (alias: `/unlock`)
+
+Permission: `bolt.command.unlock`
+
+Description: Unlock a chest.
+
+#### Edit
+
+Usage: `/bolt edit (add|remove) <access> <source...>`
+
+Permission: `bolt.command.edit`
+
+Description: Add or remove sources with given access to a protection's access list (ACL).
+
+#### Transfer
+
+Usage: `/bolt transfer <player>`
+
+Permission: `bolt.command.transfer`
+
+Description: Transfer a protection that you own to another player.
+
+#### Password
+
+Usage: `/bolt password <password>`
+
+Permission: `bolt.command.password`
+
+Description: Enter a password for a protection that has a password source added.
+
+#### Mode
+
+Usage: `/bolt mode <mode>`
+
+Permission: `bolt.command.mode`
+
+Description: Toggle a player mode. For example: persist, no lock, no spam.
+
+#### Info
+
+Usage: `/bolt info`
+
+Permission: `bolt.command.info`
+
+Description: Display protection information.
+
+### Admin
+
+#### Convert
+
+Usage: `/bolt convert` or `/bolt convert back`
+
+Permission: `bolt.command.convert`
+
+Description: Convert an existing LWC database to Bolt. See the section above about migrating.
+
+#### Debug
+
+Usage: `/bolt debug`
+
+Permission: `bolt.command.debug`
+
+Description: Displays technical protection information.
+
+#### Report
+
+Usage: `bolt.command.report`
+
+Permission: `bolt.command.report`
+
+Description: Displays technical information regarding protection event triggers and cache hits/misses.
 
 ## Permissions
 
