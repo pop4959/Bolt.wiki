@@ -11,7 +11,7 @@ Bolt includes conversions between the database formats of Bolt and LWC. If you a
 
 Please note that this currently only supports SQLite (if you don't know what this means, you are fine).
 
-Remember to take backups of your database before performing conversions, as a safety precaution! It should be fine, but 
+The conversion should be safe, but be safe and make a backup of your database(s) before continuing.
 
 ### LWC -> Bolt
 
