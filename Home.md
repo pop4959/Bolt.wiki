@@ -138,6 +138,7 @@ Description: Displays technical information regarding protection event triggers 
 Default translation language.
 
 Built-in support currently only for English, however you can create your own custom translation and use that value here.
+
 ```
 language: en
 ```
@@ -162,6 +163,38 @@ protections:
   deposit: [ "interact", "open", "deposit" ]
   withdrawal: [ "interact", "open", "withdraw" ]
   public: [ "interact", "open", "deposit", "withdraw", "mount" ]
+```
+
+Access types. Uses the same permissions mentioned above for permission types. The only difference is these are used in a protections ACL. A user's effective permission to the protection are the combination of the protection type's and any additional access they have. For example, no protection type allows users to edit or destroy the protection by default, however this can be granted using the `admin` access type.
+
+```
+access:
+  normal: [ "interact", "open", "deposit", "withdraw", "mount" ]
+  admin: [ "interact", "open", "deposit", "withdraw", "mount", "edit", "destroy" ]
+```
+
+Blocks. This is a list of blocks that are protectable, and if they will be automatically protected to a certain type upon placement.
+
+Refer to the [Material Javadoc](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for valid values here.
+
+```
+blocks:
+  chest:
+    autoProtect: private
+  ...
+```
+
+Entities. Similar to blocks, this lists any entities that are protectable and their default protection type when spawned.
+
+Refer to the [EntityType Javadoc](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) for valid values here.
+
+Before you ask, yes you can configure this to allow protecting players. Is it a good idea? Probably not.
+
+```
+entities:
+  armor_stand:
+    autoProtect: private
+  ...
 ```
 
 ## Custom Translations
