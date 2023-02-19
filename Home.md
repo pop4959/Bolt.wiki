@@ -18,7 +18,7 @@ Remember to take backups of your database before performing conversions, as a sa
 1. Ensure both plugins are installed
 2. Use the command `/bolt convert` to convert your LWC data to Bolt
 3. Uninstall LWC and restart the server
-4. Do not delete your lwc.db file, as these will be used should you decide to switch back
+4. Do not delete your lwc.db file, as it will still be useful if you decide to switch back
 
 ### Bolt -> LWC
 
