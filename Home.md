@@ -177,18 +177,20 @@ access:
 
 Blocks. This is a list of blocks that are protectable, and if they will be automatically protected to a certain type upon placement.
 
-Refer to the [Material Javadoc](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for valid values here.
+Refer to [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for valid values here. You can also [block tags](https://minecraft.fandom.com/wiki/Tag#Blocks), which can be useful for grouping many similar blocks together under one configuration. Tags start with `#` and must be quoted.
 
 ```
 blocks:
   chest:
+    autoProtect: private
+  '#shulker_boxes':
     autoProtect: private
   ...
 ```
 
 Entities. Similar to blocks, this lists any entities that are protectable and their default protection type when spawned.
 
-Refer to the [EntityType Javadoc](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) for valid values here.
+Refer to [EntityType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) for valid values here. You can also [entity type tags](https://minecraft.fandom.com/wiki/Tag#Entity_types), which can be useful for grouping many similar entities together under one configuration. Tags start with `#` and must be quoted.
 
 Before you ask, yes you can configure this to allow protecting players. Is it a good idea? Probably not.
 
