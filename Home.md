@@ -7,7 +7,7 @@ LWC has been the go-to plugin for a long time. It's a great plugin. Unfortunatel
 
 Because of this, I decided to start working on Bolt, which is intended to be a complete replacement for LWC.
 
-Bolt currently has these advantages (and more) over LWC:
+Bolt currently has these advantages over LWC:
 - Completely rewritten database handling: No blocking reads on the server thread. Faster and hopefully safer too.
 - Improved protection matchers: Every block can be protected, not only containers. Scaffolds, nether portals, vines, you name it.
 - A permission system that is much more flexible: Default protection types and permissions as well as access types and permissions can be fully customized.
