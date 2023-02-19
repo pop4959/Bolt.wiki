@@ -41,12 +41,6 @@ The conversion should be safe, but be responsible and make a backup of your data
 2. Use the command `/bolt convert back` to convert your Bolt data back to LWC
 3. Uninstall Bolt and restart the server
 
-
-
-## Features
-
-TODO
-
 ## Commands
 
 TODO
