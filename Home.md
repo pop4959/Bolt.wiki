@@ -207,6 +207,8 @@ Copy the contents of [`en.properties`](https://github.com/pop4959/Bolt/blob/mast
 
 Messages use [MiniMessage formatting](https://docs.adventure.kyori.net/minimessage/format.html). You can test [here](https://webui.adventure.kyori.net/) first to make sure it works (although it won't resolve custom placeholder tags which are added by Bolt).
 
+Keep in mind that custom translations are likely to break between versions. It is your responsibility to keep them updated.
+
 ## FAQ
 
 This section will be updated with questions that people have about LWC and Bolt.
