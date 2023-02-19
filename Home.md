@@ -1,8 +1,6 @@
 # Documentation
 Until Bolt is developed enough to write a cohesive wiki, this will serve as general documentation for features currently present in the latest development builds of Bolt. Check back often as this page is likely to be updated somewhat frequently.
 
-Last updated 2/19/2023
-
 ## Why Bolt?
 
 LWC has been the go-to plugin for a long time. It's a great plugin. Unfortunately though, due to its age and the complexity of the code, as well as some of the design decisions made early on in its development, it's difficult to update and support new modern features.
