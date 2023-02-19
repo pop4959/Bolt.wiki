@@ -129,7 +129,9 @@ Description: Displays technical information regarding protection event triggers 
 
 ## Permissions
 
-TODO
+`bolt.admin` allows the player to bypass the ACL for all protections. Effective ownership over everything.
+
+`bolt.protection.notify` notifies the player when interacting with a protection.
 
 ## Configuration
 
