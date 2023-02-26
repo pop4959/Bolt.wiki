@@ -211,7 +211,7 @@ protections:
   public: [ "interact", "open", "deposit", "withdraw", "mount" ]
 ```
 
-Access types. Uses the same permissions mentioned above for permission types. The only difference is these are used in a protections ACL. A user's effective permission to the protection are the combination of the protection type's and any additional access they have. For example, no protection type allows users to edit or destroy the protection by default, however this can be granted using the `admin` access type.
+Access types. Uses the same permissions mentioned above for permission types. The only difference is these are used in a protections ACL. A user's effective permission to the protection are the combination of the protection type's and any additional access they have. For example, no protection type allows users to edit the protection by default, however this can be granted using the `admin` access type.
 
 ```
 access:
