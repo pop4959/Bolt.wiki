@@ -24,14 +24,12 @@ If that hasn't convinced you, don't worry. LWC will still be updated, however mo
 
 Bolt includes conversions between the database formats of Bolt and LWC. If you are currently using LWC, it is incredibly easy to switch to Bolt, and likewise, switch back to LWC if things aren't working correctly.
 
-Please note that this currently only supports SQLite (if you don't know what this means, you are fine).
-
 The conversion should be safe, but be responsible and make a backup of your database(s) before continuing in case anything happens.
 
 ### LWC -> Bolt
 
 1. Ensure both plugins are installed
-2. Use the command `/bolt convert` to convert your LWC data to Bolt
+2. Use the command `/bolt admin convert` to convert your LWC data to Bolt
 3. Uninstall LWC and restart the server
 4. Do not delete your lwc.db file, as it will still be useful if you decide to switch back
 
@@ -40,7 +38,7 @@ The conversion should be safe, but be responsible and make a backup of your data
 **Important**: Please let us know by [making an issue](https://github.com/pop4959/Bolt/issues) or posting on the Bolt Discord if you are temporarily uninstalling due to a problem or missing feature. It is a goal to fix any issues preventing you from fully switching to Bolt.
 
 1. Ensure both plugins are installed
-2. Use the command `/bolt convert back` to convert your Bolt data back to LWC
+2. Use the command `/bolt admin convert back` to convert your Bolt data back to LWC
 3. Uninstall Bolt and restart the server
 
 ## Commands
@@ -107,27 +105,43 @@ Description: Display protection information.
 
 #### Convert
 
-Usage: `/bolt convert` or `/bolt convert back`
+Usage: `/bolt admin convert` or `/bolt admin convert back`
 
-Permission: `bolt.command.convert`
+Permission: `bolt.command.admin`
 
 Description: Convert an existing LWC database to Bolt. See the section above about migrating.
 
 #### Debug
 
-Usage: `/bolt debug`
+Usage: `/bolt admin debug`
 
-Permission: `bolt.command.debug`
+Permission: `bolt.command.admin`
 
 Description: Displays technical protection information.
 
+#### Purge
+
+Usage: `/bolt admin purge <player>`
+
+Permission: `bolt.command.admin`
+
+Description: Removes all protections for a given player.
+
 #### Report
 
-Usage: `bolt.command.report`
+Usage: `/bolt admin report [disable]`
 
-Permission: `bolt.command.report`
+Permission: `bolt.command.admin`
 
 Description: Displays technical information regarding protection event triggers and cache hits/misses.
+
+#### Transfer
+
+Usage: `/bolt admin transfer <player> [to]`
+
+Permission: `bolt.command.admin`
+
+Description: Force transfer a protection to a given player, or all protections from the player to another player.
 
 ## Permissions
 
