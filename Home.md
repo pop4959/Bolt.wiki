@@ -159,6 +159,36 @@ Built-in support currently only for English, however you can create your own cus
 language: en
 ```
 
+Settings
+- Use Action Bar will cause all action messages to go to your action bar instead of chat.
+
+```
+settings:
+  use-action-bar: false
+```
+
+Database configuration
+- Type is the database type; either `sqlite` (recommended) or `mysql`.
+- Path is the path of the database file (SQLite only).
+- Hostname is the host name, and optionally port, to connect to (MySQL only).
+- Database is the database name (MySQL only).
+- Username is the database login username (MySQL only).
+- Password is the database login password (MySQL only).
+- Prefix is the database table prefix.
+- Properties are a list of optional connection properties to set for the connection (MySQL only).
+
+```
+database:
+  type: sqlite
+  path: plugins/Bolt/bolt.db
+  hostname: ""
+  database: ""
+  username: ""
+  password: ""
+  prefix: ""
+  properties: [ ]
+```
+
 Protection types. You can define your own here or change the permissions that they come with.
 
 There are a few built-in permissions currently:
@@ -186,7 +216,7 @@ Access types. Uses the same permissions mentioned above for permission types. Th
 ```
 access:
   normal: [ "interact", "open", "deposit", "withdraw", "mount" ]
-  admin: [ "interact", "open", "deposit", "withdraw", "mount", "edit", "destroy" ]
+  admin: [ "interact", "open", "deposit", "withdraw", "mount", "edit" ]
 ```
 
 Blocks. This is a list of blocks that are protectable, and if they will be automatically protected to a certain type upon placement.
