@@ -71,7 +71,7 @@ Description: Add or remove sources with given access to a protection's access li
 
 #### Group
 
-Usage: `/bolt group (create|delete|add|remove|list) [group] [players...]`
+Usage: `/bolt group (create|delete|add|remove|list) <group> [players...]`
 
 Permission: `bolt.command.group`
 
