@@ -63,11 +63,27 @@ Description: Unlock a chest.
 
 #### Edit
 
-Usage: `/bolt edit (add|remove) <access> <source...>`
+Usage: `/bolt edit (add|remove) <access> <source-type> <sources...>`
 
 Permission: `bolt.command.edit`
 
 Description: Add or remove sources with given access to a protection's access list (ACL).
+
+#### Group
+
+Usage: `/bolt group (create|delete|add|remove|list) [group] [players...]`
+
+Permission: `bolt.command.group`
+
+Description: Manage custom player groups, which can be used in access lists (ACLs).
+
+#### Trust
+
+Usage: `/bolt trust [list|confirm]`
+
+Permission: `bolt.command.trust`
+
+Description: Prompt, list, or confirm changes to your trust access list.
 
 #### Transfer
 
@@ -142,6 +158,14 @@ Usage: `/bolt admin transfer <player> [to]`
 Permission: `bolt.command.admin`
 
 Description: Force transfer a protection to a given player, or all protections from the player to another player.
+
+#### Reload
+
+Usage: `/bolt admin reload`
+
+Permission: `bolt.command.admin`
+
+Description: Forces a reload of Bolt's configuration, re-loads translations, and updates protection types, access types, and protection matchers.
 
 ## Permissions
 
