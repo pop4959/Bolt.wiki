@@ -51,7 +51,7 @@ Usage: `/bolt lock [type]` (alias: `/lock [type]`)
 
 Permission: `bolt.command.lock`
 
-Description: Lock a chest. Optionally provide a protection type to lock with (defaults to private).
+Description: Lock something. Optionally provide a protection type to lock with (defaults to private).
 
 #### Unlock
 
@@ -59,7 +59,7 @@ Usage: `/bolt unlock` (alias: `/unlock`)
 
 Permission: `bolt.command.unlock`
 
-Description: Unlock a chest.
+Description: Unlock something.
 
 #### Edit
 
