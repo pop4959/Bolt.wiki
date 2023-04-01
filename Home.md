@@ -119,6 +119,14 @@ Description: Display protection information.
 
 ### Admin
 
+#### Cleanup
+
+Usage: `/bolt admin cleanup`
+
+Permission: `bolt.command.admin`
+
+Description: Clean up protections from the database that no longer physically exist in the world. This can happen, for example, when removing blocks without breaking them using other plugins such as WorldEdit.
+
 #### Convert
 
 Usage: `/bolt admin convert` or `/bolt admin convert back`
@@ -143,6 +151,14 @@ Permission: `bolt.command.admin`
 
 Description: Removes all protections for a given player.
 
+#### Reload
+
+Usage: `/bolt admin reload`
+
+Permission: `bolt.command.admin`
+
+Description: Forces a reload of Bolt's configuration, re-loads translations, and updates protection types, access types, and protection matchers.
+
 #### Report
 
 Usage: `/bolt admin report [disable]`
@@ -158,14 +174,6 @@ Usage: `/bolt admin transfer <player> [to]`
 Permission: `bolt.command.admin`
 
 Description: Force transfer a protection to a given player, or all protections from the player to another player.
-
-#### Reload
-
-Usage: `/bolt admin reload`
-
-Permission: `bolt.command.admin`
-
-Description: Forces a reload of Bolt's configuration, re-loads translations, and updates protection types, access types, and protection matchers.
 
 ## Permissions
 
