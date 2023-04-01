@@ -239,20 +239,19 @@ There are a few built-in permissions currently:
 
 ```
 protections:
-  private: [ ]
-  redstone: [ "redstone" ]
-  display: [ "interact", "open" ]
-  deposit: [ "interact", "open", "deposit" ]
-  withdrawal: [ "interact", "open", "withdraw" ]
-  public: [ "interact", "open", "deposit", "withdraw", "mount" ]
+  private: [ "redstone" ]
+  display: [ "redstone", "interact", "open" ]
+  deposit: [ "redstone", "interact", "open", "deposit" ]
+  withdrawal: [ "redstone", "interact", "open", "withdraw" ]
+  public: [ "redstone", "interact", "open", "deposit", "withdraw", "mount" ]
 ```
 
 Access types. Uses the same permissions mentioned above for permission types. The only difference is these are used in a protections ACL. A user's effective permission to the protection are the combination of the protection type's and any additional access they have. For example, no protection type allows users to edit the protection by default, however this can be granted using the `admin` access type.
 
 ```
 access:
-  normal: [ "interact", "open", "deposit", "withdraw", "mount" ]
-  admin: [ "interact", "open", "deposit", "withdraw", "mount", "edit" ]
+  normal: [ "redstone", "interact", "open", "deposit", "withdraw", "mount" ]
+  admin: [ "redstone", "interact", "open", "deposit", "withdraw", "mount", "edit" ]
 ```
 
 Blocks. This is a list of blocks that are protectable, and if they will be automatically protected to a certain type upon placement.
