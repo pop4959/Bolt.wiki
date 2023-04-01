@@ -27,7 +27,7 @@ Bolt includes conversions between the database formats of Bolt and LWC. If you a
 The conversion should be safe, but be responsible and make a backup of your database(s) before continuing in case anything happens.
 
 Please note:
-- Conversion of LWC entity protections to Bolt is supported only when a recent dev build of [Chunky](https://ci.codemc.io/job/pop4959/job/Chunky/) is installed on the server
+- Conversion of LWC entity protections to Bolt is supported when a recent dev build of [Chunky](https://ci.codemc.io/job/pop4959/job/Chunky/) is installed
 - If you used the LWC Trust add-on, this data will be automatically migrated when installing Bolt for the first time
 
 ### LWC -> Bolt
