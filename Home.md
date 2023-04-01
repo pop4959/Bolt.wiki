@@ -73,6 +73,12 @@ Permission: `bolt.command.edit`
 
 Description: Add or remove sources with given access to a protection's access list (ACL).
 
+There are a few notable built-in access source types:
+- `player` for players
+- `password` for passwords entered with `/bolt password`
+- `permission` for permission nodes
+- `group` for groups managed by `/bolt group`
+
 #### Group
 
 Usage: `/bolt group (create|delete|add|remove|list) <group> [players...]`
