@@ -271,8 +271,6 @@ Entities. Similar to blocks, this lists any entities that are protectable and th
 
 Refer to [EntityType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) for valid values here. You can also use [entity type tags](https://minecraft.fandom.com/wiki/Tag#Entity_types), which can be useful for grouping many similar entities together under one configuration. Tags start with `#` and must be quoted.
 
-Before you ask, yes you can configure this to allow protecting players. Is it a good idea? Probably not.
-
 ```
 entities:
   armor_stand:
