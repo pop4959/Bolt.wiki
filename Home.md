@@ -277,9 +277,19 @@ entities:
   ...
 ```
 
-## Custom Translations
+## Translations
 
-Making your own is super simple in Bolt. Simply drop a `<lang>.properties` file into the Bolt plugin folder. Replace `<lang>` with the name of the language that you want, and make sure that in the configuration you set this to the same value.
+### Built-in
+
+Bolt comes with many translations already included! These are contributed by community members via [Crowdin](https://crowdin.com/project/bolt-plugin).
+
+Simply edit the language option in the configuration to select any of these pre-included translations.
+
+You can find a list [here](https://github.com/pop4959/Bolt/blob/master/common/src/main/resources/lang/). Keep in mind not all may be complete! Please contribute if you notice any missing translations.
+
+### Custom
+
+Making your own translation is super simple in Bolt. Simply drop a `<lang>.properties` file into the Bolt plugin folder. Replace `<lang>` with the name of the language that you want, and make sure that in the configuration you set this to the same value.
 
 Copy the contents of [`en.properties`](https://github.com/pop4959/Bolt/blob/master/common/src/main/resources/lang/en.properties) and customize to your liking!
 
