@@ -167,7 +167,7 @@ Usage: `/bolt admin reload`
 
 Permission: `bolt.command.admin`
 
-Description: Forces a reload of Bolt's configuration, re-loads translations, and updates protection types, access types, and protection matchers.
+Description: Forces a complete reload of Bolt's configuration, re-loads translations, and updates protection types, access types, and protection matchers.
 
 #### Report
 
