@@ -119,6 +119,14 @@ Permission: `bolt.command.mode`
 
 Description: Toggle a player mode. For example: persist, no lock, no spam.
 
+#### Help
+
+Usage: `/bolt help [command]`
+
+Permission: `bolt.command.help`
+
+Description: Displays help.
+
 #### Info
 
 Usage: `/bolt info`
