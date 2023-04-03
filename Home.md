@@ -29,6 +29,7 @@ The conversion should be safe, but be responsible and make a backup of your data
 Please note:
 - Conversion of LWC entity protections to Bolt is supported when a recent dev build of [Chunky](https://ci.codemc.io/job/pop4959/job/Chunky/) is installed
 - If you used the LWC Trust add-on, this data will be automatically migrated when installing Bolt for the first time
+- If you had protectable blocks that aren't default in LWC, these will automatically be copied over to Bolt's config when installing Bolt
 
 ### LWC -> Bolt
 
