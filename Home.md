@@ -258,7 +258,8 @@ There are a few built-in permissions currently:
 - `redstone` allows using redstone on a protection
 - `edit` allows editing a protection's ACL
 - `destroy` allows destroying (literally, by destroying / killing, or via unlocking) the protection
-
+- `entity_interact` allows entities to interact with the protection
+- `entity_break_door` allows entities to break the door of a protection
 ```
 protections:
   private:
