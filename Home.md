@@ -261,19 +261,47 @@ There are a few built-in permissions currently:
 
 ```
 protections:
-  private: [ "redstone" ]
-  display: [ "redstone", "interact", "open" ]
-  deposit: [ "redstone", "interact", "open", "deposit" ]
-  withdrawal: [ "redstone", "interact", "open", "withdraw" ]
-  public: [ "redstone", "interact", "open", "deposit", "withdraw", "mount" ]
+  private:
+    require-permission: false
+    allows: [ "redstone" ]
+  display:
+    require-permission: false
+    allows: [ "redstone", "interact", "open" ]
+  deposit:
+    require-permission: false
+    allows: [ "redstone", "interact", "open", "deposit" ]
+  withdrawal:
+    require-permission: false
+    allows: [ "redstone", "interact", "open", "withdraw" ]
+  public:
+    require-permission: false
+    allows: [ "redstone", "interact", "open", "deposit", "withdraw", "mount" ]
 ```
 
 Access types. Uses the same permissions mentioned above for permission types. The only difference is these are used in a protections ACL. A user's effective permission to the protection are the combination of the protection type's and any additional access they have. For example, no protection type allows users to edit the protection by default, however this can be granted using the `admin` access type.
 
 ```
 access:
-  normal: [ "redstone", "interact", "open", "deposit", "withdraw", "mount" ]
-  admin: [ "redstone", "interact", "open", "deposit", "withdraw", "mount", "edit" ]
+  normal:
+    require-permission: false
+    allows: [ "redstone", "interact", "open", "deposit", "withdraw", "mount" ]
+  admin:
+    require-permission: true
+    allows: [ "redstone", "interact", "open", "deposit", "withdraw", "mount", "edit" ]
+```
+
+Source types. These are targets for access when editing protections.
+
+```
+sources:
+  player:
+    require-permission: false
+  group:
+    require-permission: false
+  password:
+    require-permission: false
+  permission:
+    require-permission: true
 ```
 
 Blocks. This is a list of blocks that are protectable, and if they will be automatically protected to a certain type upon placement.
