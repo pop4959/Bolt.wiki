@@ -208,6 +208,12 @@ Description: Force transfer a protection to a given player, or all protections f
 
 `bolt.protection.notify` notifies the player when interacting with a protection.
 
+`bolt.type.protection.<type>` grants permission to use a protection type (if `require-permission: true` is set for that type).
+
+`bolt.type.source.<type>` grants permission to use a source type (if `require-permission: true` is set for that type).
+
+`bolt.type.access.<type>` grants permission to use an access type (if `require-permission: true` is set for that type).
+
 ## Configuration
 
 Default translation language.
