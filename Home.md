@@ -161,6 +161,14 @@ Permission: `bolt.command.admin`
 
 Description: Displays technical protection information.
 
+#### Find
+
+Usage: `/bolt admin find <player>`
+
+Permission: `bolt.command.admin`
+
+Description: Find protections for a given player.
+
 #### Purge
 
 Usage: `/bolt admin purge <player>`
