@@ -1,7 +1,6 @@
-# Documentation
-Until Bolt is developed enough to write a cohesive wiki, this will serve as general documentation for features currently present in the latest development builds of Bolt. Check back often as this page is likely to be updated somewhat frequently.
+# Docs
 
-**Download latest: [CodeMC](https://ci.codemc.io/job/pop4959/job/Bolt/) or [Github Actions](https://github.com/pop4959/Bolt/actions)**
+**Development Builds: [CodeMC](https://ci.codemc.io/job/pop4959/job/Bolt/) or [Github Actions](https://github.com/pop4959/Bolt/actions)**
 
 ## Why Bolt?
 
