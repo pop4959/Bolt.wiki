@@ -65,6 +65,14 @@ Permission: `bolt.command.unlock`
 
 Description: Unlock something.
 
+#### Edit
+
+Usage: `/bolt edit (add|remove) <player>`
+
+Permission: `bolt.command.edit`
+
+Description: Edit a protection to add or remove a player's access.
+
 #### Modify
 
 Usage: `/bolt modify (add|remove) <access> <source-type> <sources...>`
@@ -89,7 +97,7 @@ Description: Manage custom player groups, which can be used in access lists (ACL
 
 #### Trust
 
-Usage: `/bolt trust [list|confirm]`
+Usage: `/bolt trust [list|confirm|add|remove] [player]`
 
 Permission: `bolt.command.trust`
 
