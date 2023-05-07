@@ -65,11 +65,11 @@ Permission: `bolt.command.unlock`
 
 Description: Unlock something.
 
-#### Edit
+#### Modify
 
-Usage: `/bolt edit (add|remove) <access> <source-type> <sources...>`
+Usage: `/bolt modify (add|remove) <access> <source-type> <sources...>`
 
-Permission: `bolt.command.edit`
+Permission: `bolt.command.modify`
 
 Description: Add or remove sources with given access to a protection's access list (ACL).
 
