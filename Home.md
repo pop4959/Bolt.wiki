@@ -185,6 +185,14 @@ Permission: `bolt.command.admin`
 
 Description: Removes all protections for a given player.
 
+#### Flush
+
+Usage: `/bolt admin flush`
+
+Permission: `bolt.command.admin`
+
+Description: Immediately save all protection changes to the database.
+
 #### Reload
 
 Usage: `/bolt admin reload`
