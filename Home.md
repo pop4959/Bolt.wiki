@@ -26,8 +26,8 @@ Bolt includes conversions between the database formats of Bolt and LWC. If you a
 The conversion should be safe, but be responsible and make a backup of your database(s) before continuing in case anything happens.
 
 Please note:
-- If you used the LWC Trust add-on, this data will be automatically migrated when installing Bolt for the first time
-- If you had protectable blocks that aren't default in LWC, these will automatically be copied over to Bolt's config when installing Bolt
+- If you used the LWC Trust add-on, this data will be automatically migrated when installing.
+- If you had protectable blocks that aren't in the default config, these will automatically be copied over to Bolt's config when installing.
 - If you had protected entities, converting these may take some time depending on the size of your world. You will be asked to convert these separately.
 
 ### LWC -> Bolt
