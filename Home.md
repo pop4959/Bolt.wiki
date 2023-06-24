@@ -149,7 +149,7 @@ Description: Display protection information.
 
 Usage: `/bolt admin cleanup`
 
-Permission: `bolt.command.admin`
+Permission: `bolt.command.admin.cleanup`
 
 Description: Clean up protections from the database that no longer physically exist in the world. This can happen, for example, when removing blocks without breaking them using other plugins such as WorldEdit.
 
@@ -157,7 +157,7 @@ Description: Clean up protections from the database that no longer physically ex
 
 Usage: `/bolt admin convert` or `/bolt admin convert back`
 
-Permission: `bolt.command.admin`
+Permission: `bolt.command.admin.convert`
 
 Description: Convert an existing LWC database to Bolt. See the section above about migrating.
 
@@ -165,7 +165,7 @@ Description: Convert an existing LWC database to Bolt. See the section above abo
 
 Usage: `/bolt admin debug`
 
-Permission: `bolt.command.admin`
+Permission: `bolt.command.admin.debug`
 
 Description: Displays technical protection information.
 
@@ -173,7 +173,7 @@ Description: Displays technical protection information.
 
 Usage: `/bolt admin find <player>`
 
-Permission: `bolt.command.admin`
+Permission: `bolt.command.admin.find`
 
 Description: Find protections for a given player.
 
@@ -181,7 +181,7 @@ Description: Find protections for a given player.
 
 Usage: `/bolt admin purge <player>`
 
-Permission: `bolt.command.admin`
+Permission: `bolt.command.admin.purge`
 
 Description: Removes all protections for a given player.
 
@@ -189,7 +189,7 @@ Description: Removes all protections for a given player.
 
 Usage: `/bolt admin flush`
 
-Permission: `bolt.command.admin`
+Permission: `bolt.command.admin.flush`
 
 Description: Immediately save all protection changes to the database.
 
@@ -197,7 +197,7 @@ Description: Immediately save all protection changes to the database.
 
 Usage: `/bolt admin reload`
 
-Permission: `bolt.command.admin`
+Permission: `bolt.command.admin.reload`
 
 Description: Forces a complete reload of Bolt's configuration, re-loads translations, and updates protection types, access types, and protection matchers.
 
@@ -205,7 +205,7 @@ Description: Forces a complete reload of Bolt's configuration, re-loads translat
 
 Usage: `/bolt admin report [disable]`
 
-Permission: `bolt.command.admin`
+Permission: `bolt.command.admin.report`
 
 Description: Displays technical information regarding protection event triggers and cache hits/misses.
 
@@ -213,7 +213,7 @@ Description: Displays technical information regarding protection event triggers 
 
 Usage: `/bolt admin transfer <player> [to]`
 
-Permission: `bolt.command.admin`
+Permission: `bolt.command.admin.transfer`
 
 Description: Force transfer a protection to a given player, or all protections from the player to another player.
 
