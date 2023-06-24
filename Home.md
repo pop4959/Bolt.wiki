@@ -233,6 +233,10 @@ Description: Force transfer a protection to a given player, or all protections f
 
 `bolt.type.access.<type>` grants permission to use an access type (if `require-permission: true` is set for that type).
 
+`bolt.protection.autoprotect.<type>` grants permission to auto protect a protection (if `autoProtectPermission: true` is set for that protection).
+
+`bolt.protection.lock.<type>` grants permission to lock a protection (if `lockPermission: true` is set for that protection).
+
 `bolt.command.info.full` grants permission to view full info including access list with the info command.
 
 ## Configuration
