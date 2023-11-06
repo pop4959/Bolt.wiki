@@ -245,14 +245,14 @@ Default translation language.
 
 Built-in support currently only for English, however you can create your own custom translation and use that value here.
 
-```
+```yml
 language: en
 ```
 
 Settings
 - Use Action Bar will cause all action messages to go to your action bar instead of chat.
 
-```
+```yml
 settings:
   use-action-bar: false
 ```
@@ -267,7 +267,7 @@ Database configuration
 - Prefix is the database table prefix.
 - Properties are a list of optional connection properties to set for the connection (MySQL only).
 
-```
+```yml
 database:
   type: sqlite
   path: plugins/Bolt/bolt.db
@@ -292,7 +292,7 @@ There are a few built-in permissions currently:
 - `destroy` allows destroying (literally, by destroying / killing, or via unlocking) the protection
 - `entity_interact` allows entities to interact with the protection
 - `entity_break_door` allows entities to break the door of a protection
-```
+```yml
 protections:
   private:
     require-permission: false
@@ -313,7 +313,7 @@ protections:
 
 Access types. Uses the same permissions mentioned above for permission types. The only difference is these are used in a protections ACL. A user's effective permission to the protection are the combination of the protection type's and any additional access they have. For example, no protection type allows users to edit the protection by default, however this can be granted using the `admin` access type.
 
-```
+```yml
 access:
   normal:
     require-permission: false
@@ -325,7 +325,7 @@ access:
 
 Source types. These are targets for access when editing protections.
 
-```
+```yml
 sources:
   player:
     require-permission: false
@@ -341,7 +341,7 @@ Blocks. This is a list of blocks that are protectable, and if they will be autom
 
 Refer to [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for valid values here. You can also use [block tags](https://minecraft.fandom.com/wiki/Tag#Blocks), which can be useful for grouping many similar blocks together under one configuration. Tags start with `#` and must be quoted.
 
-```
+```yml
 blocks:
   chest:
     autoProtect: private
@@ -354,12 +354,29 @@ Entities. Similar to blocks, this lists any entities that are protectable and th
 
 Refer to [EntityType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) for valid values here. You can also use [entity type tags](https://minecraft.fandom.com/wiki/Tag#Entity_types), which can be useful for grouping many similar entities together under one configuration. Tags start with `#` and must be quoted.
 
-```
+```yml
 entities:
   armor_stand:
     autoProtect: private
   ...
 ```
+
+Doors. This section is not standard and usually appears as a result of upgrading an existing server using LWC where the door features in doors.yml were enabled. It is offered primarily to make switching to Bolt easier for server owners and players expecting their old protections to work exactly as they did before.
+
+Below are the settings as they correspond to their entries in doors.yml:
+- `open-iron` is equivalent to `enabled`; if players should be able to open locked iron doors bare handed.
+- `open-double` is equivalent to `doubleDoors`; if locked double doors should open together.
+- `close-after` is equivalent to `interval`; how many seconds after opening door(s) before they automatically close.
+
+```yml
+doors:
+  open-iron: false
+  open-double: false
+  close-after: 3
+```
+
+Special entries are also automatically added to the `access` and `sources` section of the configuration which are used by the migration tool to provide support for protections which previously had the `autoclose` flag in LWC. The access type must be named exactly "autoclose" and allows the auto_close permission, and the source must be named exactly "door". Normally, it is recommended not to give players access to the special door source type and instead add the auto_close permission to protection types or access types for which auto closing is desired.
+
 
 ## Translations
 
