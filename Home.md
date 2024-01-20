@@ -345,6 +345,8 @@ Refer to [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material
 blocks:
   chest:
     autoProtect: private
+    lockPermission: false
+    autoProtectPermission: false
   '#shulker_boxes':
     autoProtect: private
   ...
