@@ -407,3 +407,5 @@ Copy the contents of [`en.properties`](https://github.com/pop4959/Bolt/blob/mast
 Messages use [MiniMessage formatting](https://docs.adventure.kyori.net/minimessage/format.html). You can test [here](https://webui.adventure.kyori.net/) first to make sure it works (although it won't resolve custom placeholder tags which are added by Bolt).
 
 Keep in mind that custom translations are likely to break between versions. It is your responsibility to keep them updated.
+
+If `per-player-locale` is enabled in the config settings, players will receive a localized message, rather than the language set via the `language` config option, unless one does not exist. In this case, you may wish to translate or stylize each language that you want to support.
