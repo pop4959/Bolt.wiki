@@ -258,11 +258,15 @@ language: en
 ```
 
 Settings
-- Use Action Bar will cause all action messages to go to your action bar instead of chat.
+- `use-action-bar`: If enabled, action messages to go to your action bar instead of chat.
+- `per-player-locale`: If enabled, players will receive localized messages, rather than the language set via the `language` config option, if available.
+- `default-modes`: A list of player modes which are enabled by default.
 
 ```yml
 settings:
   use-action-bar: false
+  per-player-locale: true
+  default-modes: []
 ```
 
 Database configuration
