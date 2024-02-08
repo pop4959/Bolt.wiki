@@ -169,6 +169,14 @@ Permission: `bolt.command.admin.debug`
 
 Description: Displays technical protection information.
 
+#### Expire
+
+Usage: `/bolt admin expire <time> (seconds|minutes|hours|days)`
+
+Permission: `bolt.command.admin.expire`
+
+Description: Removes protections that have not been accessed in some time.
+
 #### Find
 
 Usage: `/bolt admin find <player>`
@@ -177,14 +185,6 @@ Permission: `bolt.command.admin.find`
 
 Description: Find protections for a given player.
 
-#### Purge
-
-Usage: `/bolt admin purge <player>`
-
-Permission: `bolt.command.admin.purge`
-
-Description: Removes all protections for a given player.
-
 #### Flush
 
 Usage: `/bolt admin flush`
@@ -192,6 +192,14 @@ Usage: `/bolt admin flush`
 Permission: `bolt.command.admin.flush`
 
 Description: Immediately save all protection changes to the database.
+
+#### Purge
+
+Usage: `/bolt admin purge <player>`
+
+Permission: `bolt.command.admin.purge`
+
+Description: Removes all protections for a given player.
 
 #### Reload
 
