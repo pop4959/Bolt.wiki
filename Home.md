@@ -227,9 +227,11 @@ Description: Force transfer a protection to a given player, or all protections f
 
 ## Permissions
 
-`bolt.mod` allows the player to unlock any protection. This does not give them access to the protections.
+`bolt.mod` allows the player to access and view contents all protections without the ability to edit or destroy them.
 
 `bolt.admin` allows the player to bypass the ACL for all protections. Effective ownership over everything.
+
+`bolt.permission.<permission>` allows the player to bypass a permission on the ACL for all protections.
 
 `bolt.protection.notify` notifies the player when interacting with a protection.
 
