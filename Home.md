@@ -378,6 +378,8 @@ Below are the settings as they correspond to their entries in doors.yml:
 - `open-double` is equivalent to `doubleDoors`; if locked double doors should open together.
 - `close-after` is equivalent to `interval`; how many seconds after opening door(s) before they automatically close.
 
+- `fix-plugins` is an experimental setting which attempts to fix plugin interactions with doors. For example, interacting with double doors or iron doors to open them in WorldGuard regions where the player does not have permission to the region. Keep in mind this may have unintended side effects so exercise caution while using this.
+
 ```yml
 doors:
   open-iron: false
