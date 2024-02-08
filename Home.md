@@ -44,6 +44,7 @@ Please note:
 1. Ensure both plugins are installed
 2. Use the command `/bolt admin convert back` to convert your Bolt data back to LWC
 3. Uninstall Bolt and restart the server
+4. Do not delete your bolt.db file, as it will still be useful if you decide to switch back
 
 ## Commands
 
