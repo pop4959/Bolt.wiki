@@ -46,6 +46,29 @@ Please note:
 3. Uninstall Bolt and restart the server
 4. Do not delete your bolt.db file, as it will still be useful if you decide to switch back
 
+## Migration for Lockette users
+
+Bolt includes conversions for Lockette, as well as other forks like Deadbolt, LockettePro, and BlockLocker. If you are using one of these plugins, it is incredibly easy to switch to Bolt, and your existing signs will be left in place in case you want to switch back at any point.
+
+The conversion should be safe, but be responsible and make a backup of your world(s) before continuing in case anything happens.
+
+Please note:
+- Unlike the LWC migrations, converting data from Lockette can take a very long time. This is due to the fact that there is no database and Bolt will need to scan the entire world for signs and load those chunks to re-build protection data from scratch for those blocks. Simply leave it alone and it will eventually complete. It should be safe to continue using your server while the migration is taking place.
+
+### Lockette -> Bolt
+
+1. Use one of the following commands to convert your Lockette data to Bolt, depending on which plugin you have:
+- `/bolt admin convert lockette`
+- `/bolt admin convert deadbolt`
+- `/bolt admin convert lockettepro`
+- `/bolt admin convert blocklocker`
+2. Uninstall Lockette if you have not already and restart the server
+
+### Bolt -> Lockette
+
+1. Re-install Lockette
+2. Place back any signs (if applicable) that were removed after migrating to Bolt
+
 ## Commands
 
 ### Player
