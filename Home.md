@@ -33,7 +33,7 @@ Please note:
 ### LWC -> Bolt
 
 1. Ensure both plugins are installed
-2. Use the command `/bolt admin convert` to convert your LWC data to Bolt
+2. Use the command `/bolt admin convert lwc` to convert your LWC data to Bolt
 3. Uninstall LWC and restart the server
 4. Do not delete your lwc.db file, as it will still be useful if you decide to switch back
 
@@ -42,7 +42,7 @@ Please note:
 **Important**: Please let us know by [making an issue](https://github.com/pop4959/Bolt/issues) or posting on the Bolt Discord if you are temporarily uninstalling due to a problem or missing feature. It is a goal to fix any issues preventing you from fully switching to Bolt.
 
 1. Ensure both plugins are installed
-2. Use the command `/bolt admin convert back` to convert your Bolt data back to LWC
+2. Use the command `/bolt admin convert bolt` to convert your Bolt data back to LWC
 3. Uninstall Bolt and restart the server
 4. Do not delete your bolt.db file, as it will still be useful if you decide to switch back
 
