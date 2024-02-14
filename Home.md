@@ -121,7 +121,7 @@ Description: Manage custom player groups, which can be used in access lists (ACL
 
 #### Trust
 
-Usage: `/bolt trust [list|confirm|add|remove] [player]`
+Usage: `/bolt trust (add|remove) <source-type> <source> [access]`
 
 Permission: `bolt.command.trust`
 
