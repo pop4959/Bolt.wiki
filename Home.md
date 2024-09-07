@@ -403,7 +403,7 @@ entities:
 
 Doors. This section is not standard and usually appears as a result of upgrading an existing server using LWC where the door features in doors.yml were enabled. It is offered primarily to make switching to Bolt easier for server owners and players expecting their old protections to work exactly as they did before.
 
-Below are the settings as they correspond to their entries in doors.yml:
+Below are the settings as they correspond to their entries in the doors section of the config:
 - `open-iron` is equivalent to `enabled`; if players should be able to open locked iron doors bare handed.
 - `open-double` is equivalent to `doubleDoors`; if locked double doors should open together.
 - `close-after` is equivalent to `interval`; how many seconds after opening door(s) before they automatically close.
