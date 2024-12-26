@@ -441,3 +441,36 @@ Messages use [MiniMessage formatting](https://docs.adventure.kyori.net/minimessa
 Keep in mind that custom translations are likely to break between versions. It is your responsibility to keep them updated.
 
 If `per-player-locale` is enabled in the config settings, players will receive a localized message, rather than the language set via the `language` config option, unless one does not exist. In this case, you may wish to translate or stylize each language that you want to support.
+
+
+## Developer API
+
+Bolt has an API that can be used to interact with it from other plugins or to create add-ons for Bolt. The API is `org.popcraft:bolt-bukkit` published on the CodeMC repository. For example, to add the dependency in Gradle Kotlin DSL, add the following to your build script:
+
+```kt
+repositories {
+  maven("https://repo.codemc.io/repository/maven-public/")
+}
+
+dependencies {
+  compileOnly("org.popcraft:bolt-bukkit:1.1.33")
+}
+```
+
+### Using the API
+
+API operations are performed using the [`BoltAPI`](https://github.com/pop4959/Bolt/blob/master/bukkit/src/main/java/org/popcraft/bolt/BoltAPI.java) class, which can be obtained through the services manager.
+
+```java
+BoltAPI bolt = Bukkit.getServer().getServicesManager().load(BoltAPI.class);
+```
+
+### Events
+
+Bolt has a simple event system.
+
+```java
+bolt.registerListener(LockBlockEvent.class, event -> {
+  // use event
+});
+```
