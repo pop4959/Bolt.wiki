@@ -377,7 +377,7 @@ sources:
 
 Blocks. This is a list of blocks that are protectable, and if they will be automatically protected to a certain type upon placement.
 
-Refer to [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for valid values here. You can also use [block tags](https://minecraft.fandom.com/wiki/Tag#Blocks), which can be useful for grouping many similar blocks together under one configuration. Tags start with `#` and must be quoted.
+Refer to [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html) for valid values here. You can also use [block tags](https://minecraft.wiki/w/Block_tag_(Java_Edition)), which can be useful for grouping many similar blocks together under one configuration. Tags start with `#` and must be quoted.
 
 ```yml
 blocks:
@@ -392,7 +392,7 @@ blocks:
 
 Entities. Similar to blocks, this lists any entities that are protectable and their default protection type when spawned.
 
-Refer to [EntityType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) for valid values here. You can also use [entity type tags](https://minecraft.fandom.com/wiki/Tag#Entity_types), which can be useful for grouping many similar entities together under one configuration. Tags start with `#` and must be quoted.
+Refer to [EntityType](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html) for valid values here. You can also use [entity type tags](https://minecraft.wiki/w/Entity_type_tag_(Java_Edition)), which can be useful for grouping many similar entities together under one configuration. Tags start with `#` and must be quoted.
 
 ```yml
 entities:
