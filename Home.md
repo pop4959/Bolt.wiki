@@ -249,6 +249,14 @@ Permission: `bolt.command.admin.transfer`
 
 Description: Force transfer a protection to a given player, or all protections from the player to another player.
 
+#### Trust
+
+Usage: `/bolt admin trust <player> (add|remove) <source-type> <source> [access]`
+
+Permission: `bolt.command.admin.trust`
+
+Description: Prompt, list, or confirm changes to a player's trust access list.
+
 ## Permissions
 
 `bolt.mod` allows the player to access and view contents all protections without the ability to edit or destroy them.
