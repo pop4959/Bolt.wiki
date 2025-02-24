@@ -217,6 +217,14 @@ Permission: `bolt.command.admin.flush`
 
 Description: Immediately save all protection changes to the database.
 
+#### Nearby
+
+Usage: `/bolt admin nearby <radius>`
+
+Permission: `bolt.command.admin.nearby`
+
+Description: Find protections in a given radius.
+
 #### Purge
 
 Usage: `/bolt admin purge <player>`
