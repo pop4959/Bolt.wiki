@@ -149,7 +149,7 @@ Usage: `/bolt mode <mode>`
 
 Permission: `bolt.command.mode`
 
-Description: Toggle a player mode. For example: persist, no lock, no spam.
+Description: Toggle a player mode. Current modes include persist, no lock, and no spam. Persist mode repeats the current interaction until toggled off. No lock mode disables auto protect. No spam mode disables common interaction messages.
 
 #### Help
 
