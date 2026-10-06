@@ -1,6 +1,6 @@
 # Wiki
 
-**Development Builds: [CodeMC](https://ci.codemc.io/job/pop4959/job/Bolt/) or [Github Actions](https://github.com/pop4959/Bolt/actions)**
+**Development Builds: [CodeMC](https://ci.codemc.io/job/pop4959/job/Bolt/) or [Github Actions](https://github.com/pop4959/Bolt/actions?query=branch%3Amaster+event%3Apush)**
 
 ## Why Bolt?
 
