@@ -311,12 +311,44 @@ Settings
 - `use-action-bar`: If enabled, action messages to go to your action bar instead of chat.
 - `per-player-locale`: If enabled, players will receive localized messages, rather than the language set via the `language` config option, if available.
 - `default-modes`: A list of player modes which are enabled by default.
+- `transfer-requests`: If enabled, transfers require confirmation from the recipient.
+- `transfer-resets-access`: If enabled, transfers will reset the protection type and the ACL of the protection.
+
+Block settings
+
+- `dispensers-lock-blocks`: If enabled, locked dispensers will transfer their protections to shulker boxes placed by the dispenser.
+- `experimental-redstone-tracking`: If enabled, track the player who makes changes to redstone in simple cases. Experimental option.
+- `experimental-piston-movement`: If enabled, allow pistons to move protected blocks using `push` or `pull` permissions. Experimental option.
+
+Entity settings
+
+For these settings, armor stands are not considered living.
+
+- `allow-void-damage`: If enabled, protected entities can be destroyed by void damage, including damage from `/kill`.
+- `allow-living-entity-environment-damage`: If enabled, living entities can be hurt and destroyed by the environment and indirect damage sources.
+- `allow-living-entity-player-damage`: If enabled, living entities can be hurt and destroyed by direct damage from players.
+- `allow-nonliving-entity-environment-damage`: If enabled, non-living entities can be hurt and destroyed by the environment and indirect damage sources.
+- `allow-nonliving-entity-player-damage`: If enabled, non-living entities can be hurt and destroyed by direct damage from players.
+- `experimental-matcher-optimization`: If enabled, improve Bolt performance with configs including hanging entities such as item frames. Experimental option.
 
 ```yml
 settings:
   use-action-bar: false
   per-player-locale: true
   default-modes: []
+  transfer-requests: true
+  transfer-resets-access: true
+  blocks:
+    dispensers-lock-blocks: true
+    experimental-redstone-tracking: false
+    experimental-piston-movement: false
+  entities:
+    allow-void-damage: true
+    allow-living-entity-environment-damage: true
+    allow-living-entity-player-damage: true
+    allow-nonliving-entity-environment-damage: false
+    allow-nonliving-entity-player-damage: false
+    experimental-matcher-optimization: false
 ```
 
 Database configuration
@@ -354,8 +386,8 @@ There are a few built-in permissions currently:
 - `destroy` allows destroying (literally, by destroying / killing, or via unlocking) the protection
 - `entity_interact` allows entities to interact with the protection
 - `entity_break_door` allows entities to break the door of a protection
-- `push` allows pistons to push protections
-- `pull` allows pistons to pull protections
+- `push` allows pistons to push protections (if experimental option enabled)
+- `pull` allows pistons to pull protections (if experimental option enabled)
 ```yml
 protections:
   private:
