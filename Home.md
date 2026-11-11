@@ -141,7 +141,7 @@ Usage: `/bolt requests (list|accept|deny|cancel) [player]`
 
 Permission: `bolt.command.requests`
 
-Description: Manage pending protection transfer requests. List all incoming and outgoing requests, accept or deny requests from a play, or cancel your own request to a player.
+Description: Manage pending protection transfer requests. List all incoming and outgoing requests, accept or deny requests from a player, or cancel your own request to a player.
 
 #### Password
 
